@@ -404,6 +404,14 @@ footer {
   padding: 38px 6%;
 }
 
+.partners-banner {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin: 0 auto 28px;
+}
+
 footer h3,
 footer a {
   color: #fff;
@@ -1619,6 +1627,7 @@ ${body}
 </main>
 
 <footer>
+  <img class="partners-banner" src="https://raw.githubusercontent.com/Jeff7776/FFF2026-star/main/FFF_Community_Partners_Banner.jpg" alt="Community Partners: Family Foreclosure Foundation, Kids' Meals Inc., Emancipet Clinics, Love's Travel Stops &amp; Country Stores, and H-Town Recovers. Making Sure That No Family Is Left Behind, Because Every Family Is Somebody's Whole Entire World.">
   <div class="footer-grid">
     <div>
       <h3>${BRAND}</h3>
