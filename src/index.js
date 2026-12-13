@@ -3,12 +3,16 @@ const EMAIL = "Info@TheFamilyForeclosureFoundation.Org";
 const SITE = "https://thefamilyforeclosurefoundation.org";
 const HERO = "https://raw.githubusercontent.com/Jeff7776/FFF2026-star/main/family_foreclosure_foundation_hero_v2.jpg";
 const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfHdN-XTJFGQqfpt-qY5x2-wJijNpnelrdXvb0ksv2q3aJisQ/viewform";
-const ZEFFY_URL = "https://www.zeffy.com/en-US/donation-form/help-families-find-their-footing-after-losing-their-home";
-
 // Stripe live monthly Payment Links, verified live 18 Nov 2026 (no test_ in URLs).
 const STRIPE_MONTHLY_25_LIVE = "https://buy.stripe.com/9B6cN43EWasIeNz5oj8EM02";
 const STRIPE_MONTHLY_50_LIVE = "https://buy.stripe.com/00wcN4a3k30g20NbMH8EM01";
 const STRIPE_MONTHLY_100_LIVE = "https://buy.stripe.com/7sY6oGfnE6cs6h3cQL8EM03";
+
+// Stripe live one-time Payment Links, created 13 Dec 2026 (one-time, not recurring).
+const STRIPE_ONETIME_25_LIVE = "https://buy.stripe.com/bJeaEW2AScAQeNz4kf8EM04";
+const STRIPE_ONETIME_50_LIVE = "https://buy.stripe.com/6oU8w0fnEdEU20N03Z8EM05";
+const STRIPE_ONETIME_100_LIVE = "https://buy.stripe.com/14A14m0sKgR6fRD8Av8EM06";
+const STRIPE_ONETIME_250_LIVE = "https://buy.stripe.com/8x2bJ0cbs30g34R03Z8EM07";
 
 const SERVICES_SECTION = `
 <section class="content">
@@ -1406,8 +1410,11 @@ ${SERVICES_SECTION}
 <section class="content">
   <div class="card">
     <h3>Give a One-Time Gift</h3>
-    <p>Give any amount — $25, $50, $100, $250, or custom. $100 is preselected on the donation form.</p>
-    <p class="center"><a class="btn gold" href="${ZEFFY_URL}" target="_blank" rel="noopener">GIVE A ONE-TIME GIFT</a></p>
+    <p>Give $25, $50, $100, or $250 — a single gift, straight to the Foundation.</p>
+    <p class="center"><a class="btn gold" href="${STRIPE_ONETIME_25_LIVE}" target="_blank" rel="noopener">GIVE $25</a></p>
+    <p class="center"><a class="btn gold" href="${STRIPE_ONETIME_50_LIVE}" target="_blank" rel="noopener">GIVE $50</a></p>
+    <p class="center"><a class="btn gold" href="${STRIPE_ONETIME_100_LIVE}" target="_blank" rel="noopener">GIVE $100</a></p>
+    <p class="center"><a class="btn gold" href="${STRIPE_ONETIME_250_LIVE}" target="_blank" rel="noopener">GIVE $250</a></p>
   </div>
 
   <div class="card">
